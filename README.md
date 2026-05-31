@@ -1,0 +1,2 @@
+# Automated-weather-station-with-Real-Time-Data-Logging-
+Developed an embedded IoT-based smart waste monitoring system using sensors and microcontrollers for real-time waste level detection. Implemented real-time sensor data acquisition, logging, and monitoring to optimize waste collection processes. Integrated embedded hardware and communication modules to enable automated alerts and remote monitoring.
